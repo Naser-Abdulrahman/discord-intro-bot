@@ -1,0 +1,49 @@
+# Python & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.*
+venv/
+.venv/
+env/
+ENV/
+
+# Logs & Data
+*.log
+logs/
+*.json
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Audio & Binaries
+intros/
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.opus
+*.part
+bin/
+yt-dlp.exe
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
